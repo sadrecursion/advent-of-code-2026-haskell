@@ -9,9 +9,7 @@ main = do
     let frequencies = map (\g -> (head g, length g)) (group (sort numbers))
 
     let most = take 3 (sortOn (Down . snd) frequencies)
-    let result = product (map fst most)
-    print result
+    print (product (map fst most))
 
     let least = take 3 (sortOn snd frequencies)
-    let result = product (map fst least)
-    print result
+    print (product (map fst least))
