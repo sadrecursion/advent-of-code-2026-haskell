@@ -4,7 +4,7 @@ import Data.Ord (Down(..))
 
 main :: IO ()
 main = do
-    input <- readFile "day1_input.txt"
+    input <- readFile "input.txt"
     let numbers = map read (lines input) :: [Int]
     let frequencies = map (\g -> (head g, length g)) (group (sort numbers))
 
